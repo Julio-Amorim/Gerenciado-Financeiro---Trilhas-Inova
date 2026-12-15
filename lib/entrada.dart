@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 // Funções para ler o que o usuário digita no terminal.
@@ -5,7 +6,7 @@ import 'dart:io';
 // Mostra a pergunta e devolve o texto digitado (sem espaços nas pontas).
 String lerTexto(String pergunta) {
   stdout.write(pergunta);
-  String? entrada = stdin.readLineSync();
+  String? entrada = stdin.readLineSync(encoding: utf8);
   if (entrada == null) {
     return '';
   }

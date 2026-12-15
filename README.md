@@ -41,6 +41,17 @@ Para rodar os testes:
 dart test
 ```
 
+### Acentos no Windows
+
+O programa usa UTF-8 para ler e exibir textos. Se os acentos ainda aparecerem
+incorretos no terminal do Windows, configure a página de código para UTF-8 antes
+de executar:
+
+```powershell
+chcp 65001
+dart run
+```
+
 ## Organização dos arquivos
 
 - `bin/gerenciador_financeiro.dart` — menu e interação com o usuário

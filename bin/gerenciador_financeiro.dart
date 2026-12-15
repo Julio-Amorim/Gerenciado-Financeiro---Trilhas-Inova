@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:gerenciador_financeiro/gerenciador_financeiro.dart';
@@ -5,6 +6,8 @@ import 'package:gerenciador_financeiro/gerenciador_financeiro.dart';
 GerenciadorService servico = GerenciadorService();
 
 Future<void> main() async {
+  stdout.encoding = utf8;
+
   print('==========================================');
   print('     💰 BOLSO CERTO - Gerenciador Financeiro');
   print('==========================================');
@@ -16,7 +19,7 @@ Future<void> main() async {
   while (continuar) {
     mostrarMenu();
     stdout.write('Escolha uma opção: ');
-    String? opcao = stdin.readLineSync();
+    String? opcao = stdin.readLineSync(encoding: utf8);
 
     // Se a entrada acabou (Ctrl+D), encerra o programa.
     if (opcao == null) {
